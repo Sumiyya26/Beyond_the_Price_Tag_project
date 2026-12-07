@@ -1,0 +1,1 @@
+﻿Optional: put your own photos here, named title.jpg, hook.jpg and closing.jpg (landscape, at least 1920x1080). Then run from the project folder:  python presentation/_build/build.py   and they replace the generated artwork automatically (darkened so text stays readable).

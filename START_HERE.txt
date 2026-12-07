@@ -1,0 +1,57 @@
+BEYOND THE PRICE TAG - START HERE
+Muhammad Haris, Abdullah Salfi, Summiya Zahoor Ch| MS Statistics & Data Science, NUST | Dr. Hayyat
+
+Open the files in this order. Total time: about 2.5 hours.
+
+
+STEP 1 - Understand the project  (about 40 min)
+   report/project_story.md
+   The whole project explained as a simple story: the problem, the data,
+   every method, the results and the impact.
+   (A .md file is plain text. Open it with Notepad or VS Code.)
+
+
+STEP 2 - See the slides  (about 10 min)
+   presentation/Beyond_the_Price_Tag_simple.pptx
+   Open in PowerPoint and press F5 to watch it with the animations.
+   Each slide's speaker notes contain the script (simple Roman Urdu + English).
+
+
+STEP 3 - Learn your part  (about 20 min)
+   presentation/Presentation_Script_final.docx
+   What to say on every slide (Roman Urdu + English), where to click, and the hand-over lines.
+   There is an ML glossary at the end.
+
+   Who presents what:
+     Haris     slides 1-2 (opening), then 10-14 (fix, SHAP, trust, forecast, meme)
+     Abdullah  slides 3-6 (problem, pipeline, data, EDA)
+     Summiya   slides 7-9 (PCA + K-means, forecasting set-up, plot twist)
+   Whole talk: about 11 minutes (the limit is 15).
+
+
+STEP 4 - Prepare for questions  (about 1 hour)
+   presentation/QA_Preparation_Guide.pdf
+   125 likely questions with simple answers. Page 1 has the numbers to remember.
+   Read your own sections first (each section says "Who answers").
+   ML and CS questions: Haris and Abdullah.  Deep statistics questions: Summiya.
+
+
+STEP 5 - Only if you need an exact number
+   report/findings_log.md   (every result, table and number from the project)
+
+
+STEP 6 - Only if someone asks to see the code or the raw data
+   notebooks/01 to 04   (data audit, EDA, clustering, forecasting)
+   Notebooks 05 and 06 (intervals, warnings, SHAP, Sept 2026 forecast) are on Haris's Kaggle.
+   data/raw/            (the original WFP price files)
+
+
+Leave these folders alone:
+   presentation/_build   (code that generates the slides and documents)
+   presentation/photos   (optional: put your own photos here)
+
+
+BEFORE THE PRESENTATION
+   1. Rehearse together at least twice with a timer.
+   2. Use Presenter View (PowerPoint: Slide Show > Use Presenter View) so you can see the script.
+   3. Present from a Windows PC. The slides use the Segoe UI font.
